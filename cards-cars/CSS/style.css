@@ -1,0 +1,220 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    background-color: #f6f7f9;
+}
+
+/* dah el klam ally fo2 bta3 el site */
+.top-part {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    border-bottom: 1px solid #e7eef6;
+}
+
+.logo-text {
+    color: #3563e9;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    border: 1px solid #e7eef6;
+    border-radius: 50px;
+    padding: 10px 20px;
+    width: 400px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    width: 100%;
+}
+
+.top-icons {
+    display: flex;
+    align-items: center;
+}
+
+.rounded-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid #e7eef6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+.user-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 15px;
+}
+
+/* el sowar el kbera el zar2a */
+.hero-area {
+    display: flex;
+    padding: 30px 40px;
+    gap: 30px;
+}
+
+.big-box {
+    flex: 1;
+    border-radius: 10px;
+    padding: 25px;
+    color: white;
+    position: relative;
+    height: 360px;
+    overflow: hidden; 
+}
+
+.blue-color {
+    background-color: #54a6ff;
+}
+
+.dark-blue-color {
+    background-color: #3563e9;
+}
+
+.bg-car-img {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
+    z-index: 1;
+}
+
+.big-box h1 {
+    font-size: 32px;
+    width: 280px;
+    margin-bottom: 15px;
+    position: relative;
+    z-index: 2;
+}
+
+.big-box p {
+    font-size: 16px;
+    width: 280px;
+    margin-bottom: 20px;
+    opacity: 0.9;
+    position: relative;
+    z-index: 2;
+}
+
+.blue-btn {
+    background-color: #3563e9;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    position: relative;
+    z-index: 2;
+}
+
+.dark-blue-color .blue-btn {
+    background-color: #54a6ff;
+}
+
+/* goz2 el booking ally feh el pick up */
+.booking-part {
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+    justify-content: space-between;
+    margin-top: -20px; 
+    z-index: 5;
+    position: relative;
+}
+
+.white-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.small-title {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.blue-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #3563e9;
+    border-radius: 50%;
+    margin-right: 10px;
+    box-shadow: 0 0 0 4px rgba(53, 99, 233, 0.2);
+}
+
+.inputs-div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.one-input {
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid #e7eef6;
+    padding-right: 20px;
+    flex: 1;
+}
+
+.one-input:last-child {
+    border-right: none;
+    padding-right: 0;
+    padding-left: 20px;
+}
+
+.one-input span {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.one-input select {
+    border: none;
+    color: #90a3bf;
+    font-size: 12px;
+}
+
+.change-btn {
+    width: 60px;
+    height: 60px;
+    background-color: #3563e9;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 20px;
+    box-shadow: 0 10px 15px rgba(53, 99, 233, 0.3);
+    cursor: pointer;
+    border: none;
+}
